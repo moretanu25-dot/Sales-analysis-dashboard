@@ -54,3 +54,7 @@ How to Use
 Project Type
 
 Beginner Data Analytics Portfolio Project
+
+Dashboard Preview
+
+"Sales Analysis Dashboard" (dashboard.png.png)
